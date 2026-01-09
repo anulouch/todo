@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Todo App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h2>Todo List</h2>
+
+  <button onclick="showAll()">All</button>
+  <button onclick="showCompleted()">Completed</button>
+  <button onclick="showUncompleted()">Uncompleted</button>
+
+  <br><br>
+
+  <table>
+    <tr>
+      <th>ID</th>
+      <th>Task</th>
+      <th>Status</th>
+      <th>Action</th>
+    </tr>
+    <tbody id="tableBody"></tbody>
+  </table>
+
+  <script src="script.js"></script>
+</body>
+</html>
